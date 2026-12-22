@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Автобиография - Поранюк Фёдор</title>
+<style>
+  body { 
+    font-family: Arial, sans-serif; 
+    background: #f2f2f2; 
+    color: #222; 
+    margin: 0; 
+    padding: 20px; 
+    scroll-behavior: smooth;
+  }
+  .container { 
+    max-width: 800px; 
+    margin: auto; 
+    background: #ffffff; 
+    padding: 30px; 
+    border-radius: 8px; 
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1); 
+    border-top: 6px solid #c0392b; /* Красная спортивная полоса */
+  }
+  
+  h1 { 
+    color: #c0392b; 
+    text-align: center; 
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 26px;
+  }
+  
+  .subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+    font-weight: bold;
+  }
+
+  nav { 
+    text-align: center; 
+    margin-bottom: 30px; 
+    background: #2c3e50; /* Темно-синяя панель */
+    padding: 12px;
+    border-radius: 5px;
+    position: sticky;
+    top: 10px;
+    z-index: 100;
+  }
+  nav a { 
+    margin: 0 10px; 
+    text-decoration: none; 
+    color: #ffffff; 
+    font-weight: bold; 
+    font-size: 15px; 
+    transition: 0.3s;
+  }
+  nav a:hover { 
+    color: #e74c3c; 
+  }
+
+  .section { 
+    margin-top: 30px; 
+    padding: 20px; 
+    background: #fafafa;
+    border-radius: 5px; 
+    border-left: 5px solid #c0392b;
+    scroll-margin-top: 80px; 
+  }
+  .section h2 { 
+    color: #2c3e50; 
+    font-size: 20px;
+    margin-top: 0;
+  }
+  .section p { 
+    line-height: 1.7; 
+    font-size: 16px; 
+    color: #333;
+  }
+  
+  .section img {
+    max-width: 100%;      
+    max-height: 400px;    
+    width: auto;          
+    display: block;
+    margin: 15px auto;    
+    border-radius: 5px;
+    border: 2px solid #ddd;
+  }
+  
+  marquee { 
+    color: #ffffff; 
+    font-weight: bold;
+    font-size: 15px; 
+    margin: 15px 0; 
+    background: #c0392b; 
+    padding: 10px;
+    border-radius: 3px;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Поранюк Фёдор</h1>
+  <div class="subtitle">Группа 108 | Экономический факультет</div>
+
+  <nav>
+    <a href="#home">Главная</a> 
+    <a href="#city">Город</a> 
+    <a href="#school">Школа</a> 
+    <a href="#kubgu">КубГУ</a> 
+    <a href="#hobby">Спорт</a>
+  </nav>
+
+  <div id="home" class="section">
+    <h2>Обо мне</h2>
+    <marquee behavior="scroll" direction="left">Дисциплина и характер — залог победы!</marquee>
+    <img src="main.jpg" alt="Фёдор">
+    <p>Меня зовут Фёдор. Я студент КубГУ и спортсмен. Родился в Ростове-на-Дону, но сейчас живу и учусь в Краснодаре. Данный сайт расскажет о моем пути, учебе и главном увлечении — борьбе.</p>
+  </div>
+
+  <div id="city" class="section">
+    <h2>Мой город</h2>
+    <marquee behavior="alternate">Ростов-на-Дону — город-порт, Краснодар — город жизни!</marquee>
+    <img src="city.jpg" alt="Город">
+    <p>Я родился в Ростове-на-Дону, это мой родной город. Однако сейчас мой дом — Краснодар. Мне нравится южный климат и атмосфера столицы Кубани. Здесь я учусь, тренируюсь и строю планы на будущее.</p>
+  </div>
+
+  <div id="school" class="section">
+    <h2>Мои школьные годы</h2>
+    <marquee behavior="scroll" direction="right">Школа закаляет характер!</marquee>
+    <img src="school.jpg" alt="Школа">
+    <p>Школьные годы прошли интересно и насыщенно. Учеба всегда шла рука об руку с тренировками. Школа научила меня ответственности, умению находить общий язык с людьми и не сдаваться перед трудностями.</p>
+  </div>
+
+  <div id="kubgu" class="section">
+    <h2>Я в КубГУ!</h2>
+    <marquee behavior="alternate">КубГУ — знания, которые ведут к победе!</marquee>
+    <img src="kubgu.jpg" alt="Университет">
+    <p>Сейчас я учусь на экономическом факультете КубГУ по направлению «Международный менеджмент». Мне интересна экономика и управление. Уверен, полученные знания помогут мне в будущем, даже если я свяжу карьеру с профессиональным спортом.</p>
+  </div>
+
+  <div id="hobby" class="section">
+    <h2>Мое хобби — спорт</h2>
+    <marquee behavior="scroll" direction="left">Греко-римская борьба — сила и честь!</marquee>
+    <img src="hobby.jpg" alt="Борьба">
+    <p>Мое главное увлечение — греко-римская борьба. Я являюсь призером всероссийских соревнований. Борьба — это не просто спорт, это философия, дисциплина и постоянная работа над собой. Тренировки дают мне силу, выносливость и уверенность на ковре и в жизни.</p>
+  </div>
+
+</div>
+
+</body>
+</html>
